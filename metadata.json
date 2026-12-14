@@ -1,0 +1,8 @@
+{
+  "name": "A Droving",
+  "description": "Professional digital taxi meter with live GPS distance tracking, LKR fare calculation, customizable rates, trip history, receipts, and Sinhala/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
